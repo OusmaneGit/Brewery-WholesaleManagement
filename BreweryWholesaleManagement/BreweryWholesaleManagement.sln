@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BreweryWholesaleManagement.API", "BreweryWholesaleManagement.API\BreweryWholesaleManagement.API.csproj", "{C609363E-5161-4F19-82E0-F00EF5E726EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BreweryWholesaleManagement.Tests", "BreweryWholesaleManagement.Tests\BreweryWholesaleManagement.Tests.csproj", "{CDD9BA16-936A-4641-B0F5-D582F9218CAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C609363E-5161-4F19-82E0-F00EF5E726EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C609363E-5161-4F19-82E0-F00EF5E726EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C609363E-5161-4F19-82E0-F00EF5E726EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C609363E-5161-4F19-82E0-F00EF5E726EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDD9BA16-936A-4641-B0F5-D582F9218CAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDD9BA16-936A-4641-B0F5-D582F9218CAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDD9BA16-936A-4641-B0F5-D582F9218CAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDD9BA16-936A-4641-B0F5-D582F9218CAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36C72A4C-E6CB-42FB-8CCA-DFCECABF5930}
+	EndGlobalSection
+EndGlobal
